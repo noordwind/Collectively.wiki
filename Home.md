@@ -12,17 +12,26 @@ Find out more at [becollective.ly](http://becollective.ly)
 
 It all began in September 2016, when we decided that it'd be nice if we could somehow report e.g. the litter left in the woods using some designed application for this purpose. Thus, we started working on our own solution, and since we're the strong believers of the open source software, which provides the transparency required to gain the real trust of the users, we also decided that everything will be created this way.
 
-Everything we did was by using our own funds and free time, as we did not look for the investors, as the typical startup business. Since the local communities and citizens lacked such tool, we thought that someone should change it and deliver a platform that'd help us to improve the environment. We believed, and still, do believe, that it's high time that citizens, including me, you or your neighbours will take care of their city as well, instead of just relying on some public services. You can think of it as one step towards the so-called Society 2.0. 
+Everything we did was by using our own funds and free time, as we did not look for the investors, as the typical startup business. Since the local communities and citizens lacked such tool, we thought that someone should change it and deliver a platform that'd help us to improve the environment. We believed, and still, do believe, that it's high time that citizens, including me, you or your neighbors will take care of their city as well, instead of just relying on some public services or companies. You can think of it as one step towards the so-called Society 2.0. 
 
 **The evolution**
 ----------------
 
 After some time, we realized that our solution doesn't have to be tied only to negative things such as litter, so it can be much more open and universal tool, that will allow sending remarks (as we named it such) about positive things as well. Eventually, we chose 4 categories: defects, issues, suggestions, praises - which means that you can report something that you don't like, as well as something that you find to be nice and enjoyable.
 
-**The future**
+**The current**
 ----------------
 
 After few months of work, we started talking to some municipalities in Kraków (which is where the idea was born) and finally gained some attention. We're very happy to state that our first official partner is [ZZM](http://zzm.krakow.pl) (Zarząd Zieleni Miejskiej) - the unit responsible for taking care of green areas, trees, parks etc. With their support and belief in the Collectively platform, we strongly believe that it will be the first, very important step into changing the mentality of the citizens, by giving them such tool, that is easy to use, fully open and transparent and provides the link between public services and citizens, so that each one of us can take care of the environment that we are surrounded by and has a direct impact on our lives.
+
+**The future**
+----------------
+
+There are a lot of different scenarios that would further enhance the usage of the platform, just to name a few:
+* Make use of the AI such as image recognition services in order to easier categorize the remarks and distribute them to the relevant groups.
+* Introduce new category for the micro jobs, so that people could ask for help and get paid for the resolved tasks.
+* Implement the Blockchain technology for the inner payments between the users (related to the micro jobs).
+* Allow the users to organize and together perform some actions or raise the funds for the particular goals.
 
 **The possibilities**
 ----------------
