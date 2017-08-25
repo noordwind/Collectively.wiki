@@ -19,6 +19,11 @@ Everything we did was by using our own funds and free time, as we did not look f
 
 After some time, we realized that our solution doesn't have to be tied only to negative things such as litter, so it can be much more open and universal tool, that will allow sending remarks (as we named it such) about positive things as well. Eventually, we chose 4 categories: defects, issues, suggestions, praises - which means that you can report something that you don't like, as well as something that you find to be nice and enjoyable.
 
+**The future**
+----------------
+
+After few months of work, we started talking to some municipalities in Kraków (which is where the idea was born) and finally gained some attention. We're very happy to state that our first official partner is [ZZM](http://zzm.krakow.pl) (Zarząd Zieleni Miejskiej) - the unit responsible for taking care of green areas, trees, parks etc. With their support and belief in the Collectively platform, we strongly believe that it will be the first, very important step into changing the mentality of the citizens, by giving them such tool, that is easy to use, fully open and transparent and provides the link between public services and citizens, so that each one of us can take care of the environment that we are surrounded by and has a direct impact on our lives.
+
 **The possibilities**
 ----------------
 
@@ -34,12 +39,6 @@ The Collectively platform can be used for the variety of purposes, as it's prett
 * Multi-language applications. 
 * Responsive web applications.
 * Native Android application.
-
-**The future**
-----------------
-
-After few months of work, we started talking to some municipalities in Kraków (which is where the idea was born) and finally gained some attention. We're very happy to state that our first official partner is ZZM (Zarząd Zieleni Miejskiej) - the unit responsible for taking care of green areas, trees, parks etc. With their support and belief in the Collectively platform, we strongly believe that it will be the first, very important step into changing the mentality of the citizens, by giving them such tool, that is easy to use, fully open and transparent and provides the link between public services and citizens, so that each one of us can take care of the environment that we are surrounded by and has a direct impact on our lives.
-
 
 **The tech**
 ----------------
