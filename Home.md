@@ -19,7 +19,23 @@ Everything we did was by using our own funds and free time, as we did not look f
 
 After some time, we realized that our solution doesn't have to be tied only to negative things such as litter, so it can be much more open and universal tool, that will allow sending remarks (as we named it such) about positive things as well. Eventually, we chose 4 categories: defects, issues, suggestions, praises - which means that you can report something that you don't like, as well as something that you find to be nice and enjoyable.
 
-**The **
+**The future**
 ----------------
 
 After few months of work, we started talking to some municipalities in Kraków (which is where the idea was born) and finally gained some attention. We're very happy to state that our first official partner is ZZM (Zarząd Zieleni Miejskiej) - the unit responsible for taking care of green areas, trees, parks etc. With their support and belief in the Collectively platform, we strongly believe that it will be the first, very important step into changing the mentality of the citizens, by giving them such tool, that is easy to use, fully open and transparent and provides the link between public services and citizens, so that each one of us can take care of the environment that we are surrounded by and has a direct impact on our lives.
+
+
+**The tech**
+----------------
+
+You can find more info about the tech-stack by browsing the repositories related to the particular project but in general, this is what our architecture and stack look like:
+
+* Distributed, cloud based, open source platform, built with microservices.
+* Orchestration and [Docker](https://www.docker.com) container based services management using [Rancher](http://rancher.com).
+* Core API and microservices are written mostly using C# and [.NET Core 2.0](https://www.microsoft.com/net/core).
+* Native Android application.
+* Responsive web application built with [Aurelia](http://aurelia.io) framework.
+* Administration panel built with [React](https://facebook.github.io/react/) framework.
+* Real-time communication using WebSockets with [Socket.IO](https://socket.io) framework.
+
+The API documentation can be found [here](http://docs.collectively.apiary.io).
