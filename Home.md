@@ -19,6 +19,22 @@ Everything we did was by using our own funds and free time, as we did not look f
 
 After some time, we realized that our solution doesn't have to be tied only to negative things such as litter, so it can be much more open and universal tool, that will allow sending remarks (as we named it such) about positive things as well. Eventually, we chose 4 categories: defects, issues, suggestions, praises - which means that you can report something that you don't like, as well as something that you find to be nice and enjoyable.
 
+**The possibilities**
+----------------
+
+The Collectively platform can be used for the variety of purposes, as it's pretty universal solution designed for reporting things (by sending remarks) that can be of any nature, which means that you can build your own tool on top of the Collectively that is suited to your custom needs. There are many features available out of the box, such as:
+* User registration, verification and authentication using email or Facebook.
+* Account management (notification settings, avatars, password, favorite remarks, locking).
+* Remarks - sending, browsing and processing, including groups, description, tags, photos and different states.
+* Optional groups and organizations with different member roles and criteria.
+* Social features such as comments, activities, votes.
+* Reporting rules violation by users.
+* Statistics for the variety of entities.
+* Customizable email notifications.
+* Multi-language applications. 
+* Responsive web applications.
+* Native Android application.
+
 **The future**
 ----------------
 
@@ -32,6 +48,7 @@ You can find more info about the tech-stack by browsing the repositories related
 
 * Distributed, cloud based, open source platform, built with microservices.
 * Orchestration and [Docker](https://www.docker.com) container based services management using [Rancher](http://rancher.com).
+* RabbitMQ as service bus, MongoDB as storage, Redis for caching and AWS S3 for files.
 * Core API and microservices are written mostly using C# and [.NET Core 2.0](https://www.microsoft.com/net/core).
 * Native Android application.
 * Responsive web application built with [Aurelia](http://aurelia.io) framework.
