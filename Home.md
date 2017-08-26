@@ -49,7 +49,7 @@ The Collectively platform can be used for the variety of purposes, as it's prett
 * Customizable email notifications.
 * Multi-language applications. 
 * Responsive web applications.
-* Native Android application.
+* Native Android application (early beta).
 
 **The tech**
 ----------------
@@ -60,9 +60,9 @@ You can find more info about the tech-stack by browsing the repositories related
 * Orchestration and [Docker](https://www.docker.com) container based services management using [Rancher](http://rancher.com).
 * RabbitMQ as service bus, MongoDB as storage, Redis for caching and AWS S3 for files.
 * Core API and microservices are written mostly using C# and [.NET Core 2.0](https://www.microsoft.com/net/core).
-* Native Android application.
+* Native Android application (early beta).
 * Responsive web application built with [Aurelia](http://aurelia.io) framework.
-* Administration panel built with [React](https://facebook.github.io/react/) framework.
+* Administration panel built with [React](https://facebook.github.io/react/) framework (work in progress).
 * Real-time communication using WebSockets with [Socket.IO](https://socket.io) framework.
 
 The API documentation can be found [here](http://docs.collectively.apiary.io).
