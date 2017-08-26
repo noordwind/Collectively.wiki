@@ -58,8 +58,9 @@ You can find more info about the tech-stack by browsing the repositories related
 
 * Distributed, cloud based, open source platform, built with microservices.
 * Orchestration and [Docker](https://www.docker.com) container based services management using [Rancher](http://rancher.com).
-* RabbitMQ as service bus, MongoDB as storage, Redis for caching and AWS S3 for files.
 * Core API and microservices are written mostly using C# and [.NET Core 2.0](https://www.microsoft.com/net/core).
+* RabbitMQ as service bus, MongoDB as storage, Redis for caching and AWS S3 for files.
+* [Travis CI](https://travis-ci.org/noordwind) for the CI & CD services.
 * Native Android application (early beta).
 * Responsive web application built with [Aurelia](http://aurelia.io) framework.
 * Administration panel built with [React](https://facebook.github.io/react/) framework (work in progress).
