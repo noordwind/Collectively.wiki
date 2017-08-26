@@ -34,6 +34,7 @@ There are a lot of different scenarios that would further enhance the usage of t
 * Add a new category for the micro jobs, so that people could ask for help and get paid for the resolved tasks.
 * Implement the [Blockchain](https://www.blockchain.com) technology for the inner payments between the users (related to the micro jobs).
 * Allow the users to organize and together perform some actions or raise the funds for the particular goals.
+* Provide the identity (single account) that connects the citizens with the different public units.
 
 **The possibilities**
 ----------------
