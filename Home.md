@@ -71,6 +71,7 @@ You can find more info about the tech-stack by browsing the repositories related
 ----------------
 
 * [Landing page](http://becollective.ly)
+* [Fanpage](https://www.facebook.com/becollectively)
 * [Responsive web application](https://app.becollective.ly)
 * [Android application (early beta)](https://play.google.com/apps/testing/com.noordwind.apps.collectively)
 * [GitHub repositories](https://github.com/noordwind)
