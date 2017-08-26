@@ -65,4 +65,14 @@ You can find more info about the tech-stack by browsing the repositories related
 * Administration panel built with [React](https://facebook.github.io/react/) framework (work in progress).
 * Real-time communication using WebSockets with [Socket.IO](https://socket.io) framework.
 
-The API documentation can be found [here](http://docs.collectively.apiary.io).
+**The links**
+----------------
+
+* [Landing page](http://becollective.ly)
+* [Responsive web application](https://app.becollective.ly)
+* [Android application (early beta, for now only available for the Polish users)](https://play.google.com/apps/testing/com.noordwind.apps.collectively)
+* [GitHub repositories(https://github.com/noordwind)]
+* [Feedback forum](http://forum.becollective.ly)
+* [API documentation](http://docs.collectively.apiary.io)
+* [Build services](https://travis-ci.org/noordwind)
+* [Application guide (in Polish)](http://becollective.ly/guide-pl)
