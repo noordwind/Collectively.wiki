@@ -28,9 +28,11 @@ After few months of work, we started talking to some municipalities in Kraków (
 ----------------
 
 There are a lot of different scenarios that would further enhance the usage of the platform, just to name a few:
+* Partnership with more public services or companies in order to work with them together on relevant tasks.
+* Introduce gamification features to get the people more involved in resolving the sent remarks.
 * Make use of the AI such as image recognition services in order to easier categorize the remarks and distribute them to the relevant groups.
-* Introduce new category for the micro jobs, so that people could ask for help and get paid for the resolved tasks.
-* Implement the Blockchain technology for the inner payments between the users (related to the micro jobs).
+* Add a new category for the micro jobs, so that people could ask for help and get paid for the resolved tasks.
+* Implement the [Blockchain](https://www.blockchain.com) technology for the inner payments between the users (related to the micro jobs).
 * Allow the users to organize and together perform some actions or raise the funds for the particular goals.
 
 **The possibilities**
