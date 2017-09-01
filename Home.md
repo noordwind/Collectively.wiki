@@ -60,13 +60,14 @@ You can find more info about the tech-stack by browsing the repositories related
 * Distributed, cloud based, open source platform, built with microservices.
 * Orchestration and [Docker](https://www.docker.com) container based services management using [Rancher](http://rancher.com).
 * Core API and microservices are written mostly using C# and [.NET Core 2.0](https://www.microsoft.com/net/core).
-* RabbitMQ as service bus, MongoDB as storage, Redis for caching and AWS S3 for files.
+* [RabbitMQ](https://www.rabbitmq.com) as service bus, [MongoDB](https://www.mongodb.com) as storage, [Redis](https://redis.io) for caching and [AWS S3](https://aws.amazon.com/s3) for files.
 * [Travis CI](https://travis-ci.org/noordwind) for the CI & CD services.
-* Logging with [ELK Stack](https://www.elastic.co/webinars/introduction-elk-stack) and Serilog.
-* Native Android application (early beta).
-* Responsive web application built with [Aurelia](http://aurelia.io) framework.
-* Administration panel built with [React](https://facebook.github.io/react/) framework (work in progress).
-* Real-time communication using WebSockets with [Socket.IO](https://socket.io) framework.
+* Logging with [ELK Stack](https://www.elastic.co/webinars/introduction-elk-stack) and [Serilog](https://serilog.net).
+* [JWT](https://jwt.io) authentication for the end users and internally between services.
+* Native [Android](https://play.google.com/apps/testing/com.noordwind.apps.collectively) application (early beta).
+* Responsive [web application](https://app.becollective.ly) built with [Aurelia](http://aurelia.io) framework.
+* Administration [panel](https://panel.becollective.ly) built with [React](https://facebook.github.io/react/) framework (work in progress).
+* Real-time [communication](https://websockets.becollective.ly) using WebSockets with [Socket.IO](https://socket.io) framework.
 
 **The links**
 ----------------
