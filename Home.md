@@ -62,6 +62,7 @@ You can find more info about the tech-stack by browsing the repositories related
 * Core API and microservices are written mostly using C# and [.NET Core 2.0](https://www.microsoft.com/net/core).
 * RabbitMQ as service bus, MongoDB as storage, Redis for caching and AWS S3 for files.
 * [Travis CI](https://travis-ci.org/noordwind) for the CI & CD services.
+* Logging with [ELK Stack](https://www.elastic.co/webinars/introduction-elk-stack) and Serilog.
 * Native Android application (early beta).
 * Responsive web application built with [Aurelia](http://aurelia.io) framework.
 * Administration panel built with [React](https://facebook.github.io/react/) framework (work in progress).
